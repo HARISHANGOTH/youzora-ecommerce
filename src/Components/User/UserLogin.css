@@ -1,0 +1,112 @@
+/* Outer wrapper */
+.premium-login-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+  width: 100%;
+  background: #fafafa;
+}
+
+/* LEFT SIDE */
+.login-left {
+  background: #ffe6e6;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.login-left h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.login-left p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.hero-img {
+  width: 260px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+/* RIGHT SIDE */
+.login-right {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signin-title {
+  font-size: 26px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* FORM */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.pwd-box {
+  position: relative;
+}
+
+.toggle-pwd {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  cursor: pointer;
+  color: #555;
+  font-weight: 600;
+}
+
+.signin-btn {
+  margin-top: 10px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background: #e63939;
+}
+
+/* OTHER OPTIONS */
+.or {
+  text-align: center;
+  margin: 20px 0;
+  font-weight: 600;
+}
+
+.google-btn {
+  border: 1px solid #ccc;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.signup-text {
+  margin-top: 20px;
+  text-align: center;
+}

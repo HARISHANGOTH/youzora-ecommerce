@@ -36,3 +36,394 @@
     transform: rotate(360deg);
   }
 }
+.login-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: #f9f9f9;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input[type="email"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.form-group button {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.form-group button:hover {
+  background-color: #0056b3;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.btn-primary {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.input-field {
+  @apply w-full border p-3 rounded-lg focus:ring-2 focus:ring-black outline-none;
+}
+
+.btn-primary {
+  @apply bg-black text-white px-6 py-2 rounded-lg hover:bg-gray-900;
+}
+
+.btn-secondary {
+  @apply bg-gray-300 px-6 py-2 rounded-lg hover:bg-gray-400;
+}
+
+/* overall page wrapper */
+.merchant-onboard-page {
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+/* ensure your existing MerchantHeader remains - header style will come from your component */
+
+/* center wrapper */
+.onboard-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px 80px;
+}
+
+/* white card */
+.onboard-card {
+  width: 100%;
+  max-width: 980px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  padding: 22px;
+  border: 1px solid #eee;
+}
+
+/* progress row */
+.onboard-progress {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+.progress-item {
+  flex: 1;
+  text-align: center;
+}
+
+.progress-dot {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #eee;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #333;
+  border: 2px solid transparent;
+}
+
+.progress-dot.active {
+  background: black;
+  color: white;
+  border-color: black;
+}
+
+.progress-dot.done {
+  background: #e74c3c; /* red accent for done */
+  color: white;
+  border-color: #e74c3c;
+}
+
+.progress-label {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #666;
+}
+
+.progress-label.active-label {
+  color: #111;
+  font-weight: 700;
+}
+
+/* body area */
+.onboard-body {
+  padding-top: 6px;
+}
+
+/* generic step panel */
+.step-panel {
+  padding: 8px 6px 16px;
+}
+
+/* title with your site's playful font — override if you have global font-family */
+.step-title {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* grid layout for fields */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 12px 0 18px;
+}
+
+/* full width field */
+.field.full {
+  grid-column: 1 / -1;
+}
+
+/* label + input */
+.field span {
+  display: block;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid #d6d6d6;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  transition: box-shadow .12s ease, border-color .12s ease;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: #111;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* preview boxes in branding */
+.brand-previews {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.preview {
+  flex: 1;
+  border: 1px dashed #e5e5e5;
+  border-radius: 8px;
+  padding: 8px;
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview img {
+  max-width: 100%;
+  max-height: 80px;
+  object-fit: contain;
+  display: block;
+}
+
+/* empty preview placeholder */
+.empty-preview {
+  color: #888;
+  font-size: 13px;
+}
+
+/* review box */
+.review-box {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  max-height: 420px;
+  overflow:auto;
+  margin-bottom: 12px;
+}
+
+/* actions row */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* buttons - match your theme: black header + red accents */
+.btn-primary {
+  background: #e74c3c; /* your site red */
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 2px solid rgba(0,0,0,0.08);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-primary:hover { filter: brightness(.95); }
+
+.btn-secondary {
+  background: #fff;
+  color: #222;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* responsive */
+@media (max-width: 760px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .progress-dot { width: 38px; height: 38px; }
+  .onboard-card { padding: 16px; }
+}
+/* UNIFIED SCREEN SPACING */
+.onboard-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+/* FIXED CARD WIDTH FOR ALL STEPS */
+.onboard-card {
+  width: 850px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 35px 45px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  border: 1px solid #eee;
+}
+
+/* CONSISTENT TITLE */
+.step-title {
+  font-family: inherit;
+  font-size: 28px;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+/* CONSISTENT GRID */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+/* SINGLE COLUMN FIELDS */
+.field.full {
+  grid-column: span 2;
+}
+
+/* CONSISTENT FIELD LABELS */
+.field span {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* CONSISTENT INPUTS */
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  border-radius: 8px;
+  outline: none;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: #000;
+}
+
+/* CONSISTENT BUTTON ROW */
+.form-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* BUTTONS MATCH YOUR WEBSITE */
+.btn-primary {
+  background: #e53935;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.btn-secondary {
+  background: #eee;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+}

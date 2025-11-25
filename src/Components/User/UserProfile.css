@@ -1,0 +1,34 @@
+
+.user-profile-container {
+
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+.user-profile-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.user-profile-container .user-details {
+  margin-bottom: 20px;
+}
+
+.user-profile-container .user-details p {
+  margin-bottom: 10px;
+}
+
+.user-profile-container .address-details {
+  margin-top: 20px;
+}
+
+.user-profile-container .address-details h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.user-profile-container .address-details p {
+  margin-bottom: 8px;
+}

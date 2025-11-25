@@ -1,0 +1,218 @@
+/* WRAPPER */
+.pd-wrapper {
+  width: 100%;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* MAIN CONTAINER */
+.pd-container {
+  display: flex;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* LEFT AREA */
+.pd-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* MAIN IMAGE BOX */
+.pd-image-box {
+  width: 100%;
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: center;
+}
+
+.pd-main-img {
+  width: 100%;
+  max-height: 550px;
+  object-fit: contain;
+}
+
+/* THUMBNAILS */
+.pd-thumb-row {
+  display: flex;
+  gap: 12px;
+}
+
+.pd-thumb {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  cursor: pointer;
+}
+
+.pd-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pd-thumb.active {
+  outline: 3px solid #ff4a4a;
+}
+
+/* RIGHT AREA */
+.pd-right {
+  flex: 1;
+  padding-top: 10px;
+}
+
+.pd-title {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 15px;
+}
+
+/* PRICE SECTION */
+.pd-price-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pd-final {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111;
+}
+
+.pd-mrp {
+  font-size: 18px;
+  text-decoration: line-through;
+  color: gray;
+}
+
+.pd-off {
+  background: #ffe8e8;
+  padding: 6px 12px;
+  border-radius: 14px;
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+/* DESCRIPTION */
+.pd-desc {
+  margin: 12px 0;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* INFO */
+.pd-info {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.pd-info span {
+  margin-right: 20px;
+}
+
+/* TRUST BADGES */
+.pd-trust-group {
+  display: flex;
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.pd-trust-item {
+  padding: 8px 14px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+/* CTA BUTTONS */
+.pd-btn-row {
+  display: flex;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.pd-add-btn {
+  padding: 12px 22px;
+  background: linear-gradient(180deg, #ff5645, #e3493a);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(255, 87, 34, 0.25);
+}
+
+.pd-wish-btn {
+  padding: 12px 22px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* EXTRA INFO */
+.pd-small-info p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* RELATED SECTION */
+.related-heading {
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 700;
+  width: 100%;
+  text-align: center;
+}
+
+.related-grid {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.related-card {
+  width: 170px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.related-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.related-name {
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.related-price {
+  color: #d32f2f;
+  font-weight: 700;
+  margin-top: 6px;
+}

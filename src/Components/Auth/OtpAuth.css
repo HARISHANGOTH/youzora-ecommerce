@@ -1,0 +1,38 @@
+/* OtpAuth.css */
+.otp-page { display:flex; justify-content:center; padding:48px 20px; background:#fbfbfb; min-height:80vh; }
+.otp-card { width:100%; max-width:1024px; display:flex; border-radius:12px; overflow:hidden; background:#fff; box-shadow:0 10px 40px rgba(0,0,0,0.06); }
+.otp-left { flex:1; background:#fdeaea; padding:40px; text-align:center; }
+.otp-left h2{ font-size:28px; margin-bottom:8px; }
+.otp-left p{ color:#666; margin-bottom:22px; }
+.otp-ill{ width:180px; opacity:0.95; }
+
+.otp-right { flex:1; padding:36px; }
+.otp-right h3{ font-size:22px; margin-bottom:14px; }
+.field-row{ display:flex; gap:12px; margin:12px 0 18px; align-items:center; }
+.field-row select{ padding:10px 8px; border-radius:6px; border:1px solid #eee; background:#fff; }
+.field-row input{ flex:1; padding:12px 10px; border-radius:8px; border:1px solid #ddd; }
+
+.btn-primary{ display:block; width:100%; background:#ff3e35; color:white; border:none; padding:12px 14px; border-radius:8px; cursor:pointer; margin-top:10px; font-weight:600; }
+.btn-ghost{ width:100%; background:white; border:1px solid #ddd; padding:10px; border-radius:8px; margin-top:8px; cursor:pointer; }
+
+.or-line{ text-align:center; margin:12px 0; color:#888; }
+
+.form-error{ margin-top:8px; color:#c52828; font-weight:600; }
+
+/* verify */
+.otp-card.small{ max-width:520px; margin:60px auto; text-align:center; padding:26px; }
+.otp-inputs{ display:flex; gap:12px; justify-content:center; margin:18px 0; }
+.otp-inputs input{ width:56px; height:56px; font-size:24px; text-align:center; border-radius:8px; border:1px solid #ddd; }
+.resend-area{ margin-top:12px; display:flex; gap:12px; align-items:center; justify-content:center; }
+.btn-link{ background:none; border:none; color:#007bff; cursor:pointer; }
+
+/* profile */
+.profile-page{ display:flex; justify-content:center; padding:48px; background:#fafafa; }
+.profile-card{ width:100%; max-width:720px; background:#fff; padding:28px; border-radius:10px; box-shadow:0 8px 30px rgba(0,0,0,0.04); }
+.profile-card h2{ margin-bottom:12px; }
+.profile-card label{ display:block; margin-top:12px; font-weight:600; }
+.profile-card input{ width:100%; padding:10px; margin-top:8px; border-radius:8px; border:1px solid #eee; }
+.gender-row{ display:flex; gap:8px; margin-top:8px;}
+.gender-row button{ padding:8px 12px; border-radius:8px; border:1px solid #ddd; background:#fff; cursor:pointer;}
+.gender-row button.active{ background:#ffefef; border-color:#ffbfbf; }
+.profile-actions{ margin-top:18px; display:flex; justify-content:flex-end; }

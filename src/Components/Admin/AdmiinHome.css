@@ -1,0 +1,32 @@
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .link-item {
+    font-size: 18px;
+  }
+  
+  .link-item a {
+    text-decoration: none;
+    color: #007bff;
+    transition: color 0.3s ease;
+  }
+  
+  .link-item a:hover {
+    color: #0056b3;
+  }
+  

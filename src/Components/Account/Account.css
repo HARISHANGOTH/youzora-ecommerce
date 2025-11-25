@@ -1,0 +1,212 @@
+/* ------------------------------
+   BASIC RESET
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+}
+
+/* ------------------------------
+   LAYOUT WRAPPER
+--------------------------------*/
+.account-wrapper {
+  width: 100%;
+  max-width: 1300px;
+  margin: 40px auto;
+  display: flex;
+  gap: 35px;
+  padding: 0 20px;
+}
+
+/* ------------------------------
+   SIDEBAR
+--------------------------------*/
+.account-sidebar {
+  width: 260px;
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  height: fit-content;
+  position: sticky;
+  top: 90px;
+}
+
+.account-user {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.account-user-name {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.account-user-email {
+  font-size: 13px;
+  margin-top: 5px;
+  padding: 6px 10px;
+  display: inline-block;
+  background: #f2f2f2;
+  border-radius: 6px;
+  color: #444;
+}
+
+/* Sidebar Menu */
+.account-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.account-link {
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.account-link:hover {
+  background: #ffecef;
+  color: #e03060;
+}
+
+.account-link.active {
+  background: #ffe3ea;
+  color: #e11d48;
+  font-weight: 600;
+}
+
+/* Logout Button */
+.logout-btn {
+  color: #d03030 !important;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #ffe3e3;
+}
+
+/* ------------------------------
+   CONTENT AREA
+--------------------------------*/
+.account-content {
+  flex: 1;
+  padding: 30px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+/* ------------------------------
+   SECTION TITLES
+--------------------------------*/
+.account-section-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ------------------------------
+   FORMS (Personal Info, Addresses)
+--------------------------------*/
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.account-form label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.account-form input,
+.account-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.account-form input:focus,
+.account-form select:focus {
+  border-color: #ff5c8a;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 92, 138, 0.2);
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+.btn-save {
+  width: 180px;
+  padding: 12px;
+  background: #ff4f73;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-save:hover {
+  background: #e23359;
+}
+
+/* ------------------------------
+   EMPTY STATE (Orders, Wishlist)
+--------------------------------*/
+.empty-state {
+  margin-top: 40px;
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}
+
+.empty-state img {
+  width: 200px;
+  opacity: 0.8;
+}
+
+/* ------------------------------
+   RESPONSIVE DESIGN
+--------------------------------*/
+@media (max-width: 992px) {
+  .account-wrapper {
+    flex-direction: column;
+  }
+
+  .account-sidebar {
+    width: 100%;
+    position: static;
+    box-shadow: none;
+    border: 1px solid #eee;
+  }
+
+  .account-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .btn-save {
+    width: 100%;
+  }
+}

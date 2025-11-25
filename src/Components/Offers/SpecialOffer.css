@@ -1,0 +1,66 @@
+.offer-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.offer-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffecec;
+  width: 90%;
+  border-radius: 15px;
+  padding: 25px 40px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.offer-text-section {
+  flex: 1.2;
+}
+
+.offer-title {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #d32f2f;
+}
+
+.offer-subtitle {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.offer-highlight {
+  color: #e53935;
+  font-weight: bold;
+  font-size: 26px;
+}
+
+.offer-condition {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.offer-btn {
+  padding: 10px 25px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.offer-btn:hover {
+  background: #b71c1c;
+}
+
+.offer-image img {
+  width: 260px;
+  border-radius: 12px;
+}
